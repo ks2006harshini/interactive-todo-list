@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">MY DAILY PLANNER</p>
+      <h1>To-Do List</h1>
+      <p class="subtitle">Small steps make big progress.</p>
+    </header>
+
+    <form id="form" class="add-form">
+      <input id="text" type="text" placeholder="What do you need to do?" maxlength="150" autocomplete="off" aria-label="New task">
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="task-panel">
+      <div class="panel-top">
+        <p id="count">0 tasks left</p>
+        <button id="clear-completed" class="text-button" type="button">Clear completed</button>
+      </div>
+      <nav class="filters" aria-label="Task filters">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="active">Active</button>
+        <button class="filter" type="button" data-filter="done">Done</button>
+      </nav>
+      <ul id="list" class="task-list"></ul>
+      <p id="empty-message" class="empty-message">No tasks here yet. Add your first task above!</p>
+    </section>
+    <footer>Tasks are saved in this browser automatically.</footer>
+  </main>
+</body>
+</html>
