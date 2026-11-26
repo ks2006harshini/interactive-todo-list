@@ -39,8 +39,8 @@ Tasks are stored in one JavaScript array named `tasks`. When the page starts, `l
 - [ ] Open a private/incognito window and confirm it starts with a separate empty list
 
 ## Submission
-- Live app link: add your deployed URL
-- Source code link: add your public GitHub repository URL
+- Live app link: https://ks2006harshini.github.io/interactive-todo-list/
+- Source code link: https://github.com/ks2006harshini/interactive-todo-list.git
 - Data storage explanation: see the section above
 
 ## Known limitation
